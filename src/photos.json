@@ -38,5 +38,61 @@
   "source": "https://www.pexels.com/photo/7285965/",
   "used_on": "/contact/",
   "focus_y": 0.5
+ },
+ {
+  "id": 6349402,
+  "slug": "electrician-hand-tools-and-wire-connectors-6349402",
+  "alt": "Pliers, a multi-bit screwdriver and insulated wire connectors laid out on a white surface",
+  "source": "https://www.pexels.com/photo/6349402/",
+  "used_on": "/services/",
+  "focus_y": 0.5
+ },
+ {
+  "id": 40736532,
+  "slug": "portable-generator-on-wet-driveway-40736532",
+  "alt": "Portable gas generator on wheels sitting on a wet driveway with fallen leaves",
+  "source": "https://www.pexels.com/photo/40736532/",
+  "used_on": "/services/generator-installation/",
+  "focus_y": 0.08
+ },
+ {
+  "id": 257736,
+  "slug": "hand-pointing-at-tripped-breakers-in-panel-257736",
+  "alt": "Hand pointing at circuit breakers inside an open distribution panel full of wiring",
+  "source": "https://www.pexels.com/photo/257736/",
+  "used_on": "/services/emergency-electrician/",
+  "focus_y": 0.5
+ },
+ {
+  "id": 7647233,
+  "slug": "electrician-repairing-wall-outlet-7647233",
+  "alt": "Electrician repairing a wall outlet with the cover plate removed",
+  "source": "https://www.pexels.com/photo/7647233/",
+  "used_on": "/services/electrical-repair/",
+  "focus_y": 0.5
+ },
+ {
+  "id": 32497160,
+  "slug": "electrician-working-in-home-breaker-panel-32497160",
+  "alt": "Electrician working inside an open residential breaker panel in a garage",
+  "source": "https://www.pexels.com/photo/32497160/",
+  "used_on": "/services/electrical-panel-upgrade/",
+  "focus_y": 0.5
+ },
+ {
+  "id": 27355833,
+  "slug": "wall-mounted-level-2-ev-charger-27355833",
+  "alt": "Wall-mounted home EV charger on a brick wall beside a garage door, with the plug in hand",
+  "source": "https://www.pexels.com/photo/27355833/",
+  "used_on": "/services/ev-charger-installation/",
+  "focus_y": 0.5
+ },
+ {
+  "id": 3616763,
+  "slug": "new-wiring-pulled-through-wall-during-renovation-3616763",
+  "alt": "New electrical cable looped out of a freshly finished wall above empty outlet boxes during a renovation",
+  "source": "https://www.pexels.com/photo/3616763/",
+  "used_on": "/services/house-rewiring/",
+  "focus_y": 0.35
  }
 ]

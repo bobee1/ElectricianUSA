@@ -5,21 +5,31 @@ Rules: "Local Service Site SEO Criteria & AI Prompt" (https://claude.ai/artifact
 Plan: "Nationwide Electrician Local Services Site — Build Plan" (https://claude.ai/artifact/4J7FJgbPEGX4g5cFcenm3N).
 Full step log: [docs/RECORD-REGISTER.md](docs/RECORD-REGISTER.md).
 
-Last updated: 2026-12-12 (Build 2 — research and site plan done; waiting for owner approval)
+Last updated: 2026-12-12 (Build 3 — services hub + first 6 service pages done)
 
 ## Previous
 - Build plan written (2026-11-16): one national brand, gated city waves, doorway-page safeguards, Cloudflare hosting.
 - Service taxonomy (2026-12-11): 27 services, 184 micro-services, 466 nano-services, with Semrush US volume, KD, CPC and intent for all 650 phrases (Semrush website, Bulk Analysis). Files: `docs/Electrician_Services_Keyword_Taxonomy.xlsx`, `research/01-service-keywords-semrush-ui.tsv`.
 - City list (2026-12-11): 8,361 U.S. places with 5,000+ residents (4,900 incorporated, 1,559 towns/townships, 1,902 CDPs), comparing Census PEP Vintage 2025, the 2020 base and ACS 5-year 2019-2023 and 2020-2024. File: `docs/USA_Cities_5000plus_Population_Sources.xlsx`.
 
-## Current — Build 2: research and site plan (done, awaiting approval)
+## Current — Build 3: services hub + first 6 service pages (done)
+- **Pages (7 new, 16 total):** /services/ hub (868 words, problem-to-service table, hiring checklist) and service pages: generator installation (1,626 words), emergency electrician (1,502), EV charger installation (1,660), electrical repair (1,654), electrical panel upgrade (1,563), house rewiring (1,662).
+- **Each service page:** quick answer with a sourced fact, what's included checklist, signs/causes table, numbered process, competitor-gap sections, cost factors (no prices), DIY vs. pro, 5–6 FAQs (FAQPage schema), sources + last-reviewed note, related services, 2 CTA boxes, Service + WebPage + BreadcrumbList schema with Wikipedia entity links.
+- **Diagrams (inline SVG):** generator transfer switch, EV circuit sizing (125% rule), panel vs. service upgrade.
+- **Photos:** 7 new Pexels photos converted to WebP 1200/800/480 (largest 135 KB), one page each (`src/photos.json`).
+- **Sources opened:** EIA 2024 outage hours, CPSC generator CO deaths (≈85/yr), CPSC 516 aluminum wiring, CPSC 5133 AFCIs, ESFI AFCI, EPA home EV charging and charging basics, AFDC, IRS energy-credit FAQs (25C ended for property placed in service after 2025; 30C after June 30, 2026), Rewiring America panel upgrade.
+- **Home:** title now "Electrical Services & Electricians Nationwide | BrightWyre"; H1 "Electrical Services Across the United States"; in-text links to EV charger and generator pages (1,798 words).
+- **Checks:** audit PASS 0 issues (service word range raised to 1,000–2,000 per the approved Build 2 targets); readability FK 6.5–8.0; site audit clean; no overflow or console errors at 360/768/1280; Lighthouse mobile EV page 99/100/100/100, LCP 1.6 s, CLS 0. Every new service page has 3+ in-text inbound links.
+- **Deferred to later builds:** "Local note" links and "near you" pills (need location pages, Build 4); "Helpful guides" cards (need guides, Build 5); glossary auto-links.
+
+## Previous builds
+### Build 2: research and site plan (approved 2026-12-12)
 - **Plan doc:** "BrightWyre Site Plan — Build 2 Research" (https://claude.ai/artifact/9AmgCDRvRhgr36EVzfK31F).
 - **Head terms:** "electrical services" 33,100/mo at KD 5 becomes the home primary; "electrician near me" 301,000 (KD 40) is the target for home and every city page.
 - **Keyword map:** primary + secondary keywords for all 27 hubs, build batches 3, 3b–3e (`research/02-service-hub-keyword-map.csv`).
 - **SERPs:** Semrush top 10 for the 6 Build 3 keywords; 10 competitor pages benchmarked (`research/05-competitor-benchmarks-build3.csv`). Length targets 1,300–2,000 words.
 - **Cities:** "electrician {city}" checked for the 200 largest cities; 159 have 100+ searches. Wave 1 = 30 cities by volume × (100 − KD) (`research/03-city-demand-top200.csv`).
 
-## Previous builds
 ### Build 1: site foundation, core pages and legal pages (done)
 - **Brand:** BrightWyre; logo set (house + lightning bolt mark, "Bright" + "Wyre" wordmark), app icons, favicon, social image. Design system "Midnight + Volt": #1b1f4b, #facc15 call buttons with dark text, #a16207 amber, #3341b0 links.
 - **Engine:** forked from PipeMend's generator (`build.py`), rebranded; audit, readability and site-audit scripts; Cloudflare `_headers` (security headers, CSP, `pages.dev` noindex) and `_redirects`; contact-form function (Resend).
@@ -34,8 +44,8 @@ Last updated: 2026-12-12 (Build 2 — research and site plan done; waiting for o
 ## Coming
 | Build | Scope | Needs from owner |
 | --- | --- | --- |
-| 3 | Services hub + first 6 service pages (generator installation, emergency electrician, EV charger installation, electrical repair, panel upgrade, house rewiring); home title to lead with "Electrical Services" | Approve the Build 2 plan |
-| 3b–3e | Remaining 21 service hub pages, 6 per build | — |
+| 3b | Ceiling fan installation, outlet and GFCI installation, outdoor lighting, lighting installation, surge protection, commercial electrician | — |
+| 3c–3e | Remaining 15 service hub pages, 6 per build | — |
 | 4 | Locations hub + 51 state pages (licensing board, NEC edition adopted, housing age, utilities, storm risk) | — |
 | 5 | Guides hub, glossary (50+ terms), first guides from the informational keywords (breaker keeps tripping, lights flickering, aluminum wiring, panel cost factors…) | — |
 | 6+ | Wave 1 city pages (30) in batches of 10, then wave 2 (129), then micro-service pages (184) in batches | — |

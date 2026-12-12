@@ -32,4 +32,10 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 26 | 2026-12-12 | 2 | "electrician {city}" for 200 largest cities; waves scored | Done | 159 cities 100+/mo; wave 1 = 30; `research/03-city-demand-top200.csv` |
 | 27 | 2026-12-12 | 2 | Semrush SERP top 10 for 6 Build 3 keywords; 10 competitor pages benchmarked | Done | `research/05-competitor-benchmarks-build3.csv`; SEO Writing Assistant locked, lengths estimated |
 | 28 | 2026-12-12 | 2 | Site plan doc for owner approval | Done | https://claude.ai/artifact/9AmgCDRvRhgr36EVzfK31F |
-| 29 | — | 3 | Services hub + 6 service pages | Planned | After plan approval |
+| 29 | 2026-12-12 | 3 | Owner approved the Build 2 plan | Done | "APPROVED — Build 3, follow our rules" |
+| 30 | 2026-12-12 | 3 | 7 Pexels photos picked, converted to WebP 1200/800/480 | Done | IDs 6349402, 40736532, 257736, 7647233, 32497160, 27355833, 3616763 |
+| 31 | 2026-12-12 | 3 | Sources opened for service facts | Done | EIA, CPSC (CO, 516, 5133), ESFI, EPA, AFDC, IRS, Rewiring America |
+| 32 | 2026-12-12 | 3 | Services hub + 6 service pages written | Done | 1,502–1,662 words each; 3 SVG diagrams; FAQs, sources, schema |
+| 33 | 2026-12-12 | 3 | Home title/H1 moved to "Electrical Services"; in-text links added | Done | Home 1,798 words |
+| 34 | 2026-12-12 | 3 | Audit, readability, site audit, responsive, Lighthouse | Done | PASS 0 issues; FK 6.5–8.0; EV page 99/100/100/100 |
+| 35 | — | 3b | Next 6 service pages | Planned | Ceiling fan, outlet/GFCI, outdoor lighting, lighting, surge protection, commercial |
