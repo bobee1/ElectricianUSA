@@ -1,0 +1,201 @@
+NAME,ST,population_2025,keyword,volume_us,kd,score,wave
+Fort Worth city,TX,1028117.0,electrician fort worth,1900.0,21.0,1501.0,1
+Phoenix city,AZ,1665481.0,electrician phoenix,1900.0,25.0,1425.0,1
+Houston city,TX,2397315.0,electrician houston,1300.0,12.0,1144.0,1
+Miami city,FL,489812.0,electrician miami,1300.0,15.0,1105.0,1
+San Antonio city,TX,1548422.0,electrician san antonio,1300.0,31.0,897.0,1
+Seattle city,WA,784777.0,electrician seattle,1300.0,31.0,897.0,1
+Chandler city,AZ,278748.0,electrician chandler,880.0,7.0,818.4,1
+Colorado Springs city,CO,494743.0,electrician colorado springs,1600.0,49.0,816.0,1
+Las Vegas city,NV,679817.0,electrician las vegas,1300.0,38.0,806.0,1
+Scottsdale city,AZ,243006.0,electrician scottsdale,1000.0,21.0,790.0,1
+Denver city,CO,740613.0,electrician denver,1300.0,44.0,728.0,1
+Aurora city,CO,410053.0,electrician aurora co,880.0,20.0,704.0,1
+San Diego city,CA,1406106.0,electrician san diego,1300.0,47.0,689.0,1
+Nashville-Davidson metropolitan government (balance),TN,721074.0,electrician nashville,880.0,22.0,686.4,1
+Austin city,TX,1002632.0,electrician austin,880.0,22.0,686.4,1
+Dallas city,TX,1329491.0,electrician dallas,1000.0,33.0,670.0,1
+Sacramento city,CA,536449.0,electrician sacramento,880.0,24.0,668.8,1
+Riverside city,CA,323057.0,electrician riverside,720.0,8.0,662.4,1
+Los Angeles city,CA,3869089.0,electrician los angeles,1000.0,35.0,650.0,1
+Charlotte city,NC,964784.0,electrician charlotte,880.0,28.0,633.6,1
+Raleigh city,NC,506306.0,electrician raleigh,880.0,28.0,633.6,1
+Chicago city,IL,2731585.0,electrician chicago,1000.0,37.0,630.0,1
+Tampa city,FL,413554.0,electrician tampa,1000.0,37.0,630.0,1
+Anchorage municipality,AK,287155.0,electrician anchorage,720.0,15.0,612.0,1
+Fort Collins city,CO,171500.0,electrician fort collins,720.0,18.0,590.4,1
+Tucson city,AZ,548371.0,electrician tucson,1000.0,41.0,590.0,1
+Indianapolis city (balance),IN,901116.0,electrician indianapolis,720.0,24.0,547.2,1
+Lakewood city,CO,156927.0,electrician lakewood,590.0,8.0,542.8,1
+Bakersfield city,CA,422165.0,electrician bakersfield,720.0,25.0,540.0,1
+Fort Lauderdale city,FL,188677.0,electrician fort lauderdale,590.0,9.0,536.9,1
+Tulsa city,OK,416209.0,electrician tulsa,720.0,27.0,525.6,2
+Orlando city,FL,333888.0,electrician orlando,880.0,41.0,519.2,2
+San Jose city,CA,989814.0,electrician san jose,720.0,28.0,518.4,2
+Philadelphia city,PA,1574281.0,electrician philadelphia,720.0,30.0,504.0,2
+Portland city,OR,635109.0,electrician portland,880.0,43.0,501.6,2
+Atlanta city,GA,529110.0,electrician atlanta,880.0,45.0,484.0,2
+Chula Vista city,CA,275533.0,electrician chula vista,480.0,8.0,441.6,2
+Salt Lake City city,UT,218428.0,electrician salt lake city,720.0,40.0,432.0,2
+Memphis city,TN,609647.0,electrician memphis,590.0,27.0,430.7,2
+Lubbock city,TX,273071.0,electrician lubbock,590.0,27.0,430.7,2
+Durham city,NC,305561.0,electrician durham,480.0,12.0,422.4,2
+Fresno city,CA,555549.0,electrician fresno,590.0,30.0,413.0,2
+Pittsburgh city,PA,307632.0,electrician pittsburgh,590.0,32.0,401.2,2
+Spokane city,WA,230783.0,electrician spokane,590.0,33.0,395.3,2
+Albuquerque city,NM,556588.0,electrician albuquerque,480.0,18.0,393.6,2
+Oceanside city,CA,170483.0,electrician oceanside,390.0,2.0,382.2,2
+Garland city,TX,249625.0,electrician garland,390.0,7.0,362.7,2
+Tacoma city,WA,229816.0,electrician tacoma,480.0,25.0,360.0,2
+Cincinnati city,OH,314367.0,electrician cincinnati,480.0,26.0,355.2,2
+Overland Park city,KS,203677.0,electrician overland park,390.0,9.0,354.9,2
+Springfield city,MO,169847.0,electrician springfield mo,390.0,9.0,354.9,2
+Naperville city,IL,153114.0,electrician naperville,390.0,13.0,339.3,2
+Santa Rosa city,CA,179437.0,electrician santa rosa,390.0,15.0,331.5,2
+Minneapolis city,MN,430324.0,electrician minneapolis,590.0,45.0,324.5,2
+Mesa city,AZ,513656.0,electrician mesa,390.0,20.0,312.0,2
+Bellevue city,WA,154193.0,electrician bellevue,320.0,6.0,300.8,2
+Cape Coral city,FL,236264.0,electrician cape coral,320.0,6.0,300.8,2
+Roseville city,CA,167302.0,electrician roseville,390.0,23.0,300.3,2
+Boise City city,ID,238429.0,electrician boise,390.0,24.0,296.4,2
+Kansas City city,MO,521220.0,electrician kansas city mo,590.0,50.0,295.0,2
+Baltimore city,MD,569997.0,electrician baltimore,590.0,50.0,295.0,2
+Reno city,NV,283621.0,electrician reno,480.0,39.0,292.8,2
+Sioux Falls city,SD,213748.0,electrician sioux falls,390.0,27.0,284.7,2
+Louisville/Jefferson County metro government (balance),KY,641962.0,electrician louisville,480.0,41.0,283.2,2
+Omaha city,NE,488797.0,electrician omaha,590.0,52.0,283.2,2
+Alexandria city,VA,160662.0,electrician alexandria,320.0,13.0,278.4,2
+Cary town,NC,183582.0,electrician cary,320.0,13.0,278.4,2
+Jacksonville city,FL,1017689.0,electrician jacksonville,480.0,44.0,268.8,2
+McKinney city,TX,236001.0,electrician mckinney,320.0,16.0,268.8,2
+Tempe city,AZ,190571.0,electrician tempe,320.0,16.0,268.8,2
+Corpus Christi city,TX,317247.0,electrician corpus christi,390.0,33.0,261.3,2
+Greensboro city,NC,308667.0,electrician greensboro,320.0,19.0,259.2,2
+Richmond city,VA,237257.0,electrician richmond,320.0,19.0,259.2,2
+Birmingham city,AL,195893.0,electrician birmingham,390.0,36.0,249.6,2
+Long Beach city,CA,450469.0,electrician long beach,260.0,4.0,249.6,2
+Virginia Beach city,VA,453737.0,electrician virginia beach,480.0,49.0,244.8,2
+Eugene city,OR,178618.0,electrician eugene,480.0,49.0,244.8,2
+Boston city,MA,672973.0,electrician boston,320.0,25.0,240.0,2
+Pasadena city,TX,148539.0,electrician pasadena,320.0,26.0,236.8,2
+Oklahoma City city,OK,719849.0,electrician oklahoma city,320.0,28.0,230.4,2
+Lancaster city,CA,170084.0,electrician lancaster,260.0,12.0,228.8,2
+Frisco city,TX,236955.0,electrician frisco,320.0,29.0,227.2,2
+Des Moines city,IA,212086.0,electrician des moines,480.0,53.0,225.6,2
+Baton Rouge city,LA,222795.0,electrician baton rouge,320.0,30.0,224.0,2
+Vancouver city,WA,199698.0,electrician vancouver,260.0,14.0,223.6,2
+New York city,NY,8584629.0,electrician new york,390.0,43.0,222.3,2
+Arlington city,TX,402134.0,electrician arlington tx,260.0,15.0,221.0,2
+Fort Wayne city,IN,275203.0,electrician fort wayne,320.0,33.0,214.4,2
+Gilbert town,AZ,287285.0,electrician gilbert,210.0,1.0,207.9,2
+Glendale city,AZ,260572.0,electrician glendale az,210.0,2.0,205.8,2
+Urban Honolulu CDP,HI,341868.0,electrician honolulu,260.0,22.0,202.8,2
+Santa Clarita city,CA,228430.0,electrician santa clarita,210.0,4.0,201.6,2
+Charleston city,SC,159423.0,electrician charleston,260.0,23.0,200.2,2
+Chattanooga city,TN,194144.0,electrician chattanooga,320.0,38.0,198.4,2
+Hollywood city,FL,157019.0,electrician hollywood,210.0,8.0,193.2,2
+Cleveland city,OH,363608.0,electrician cleveland,260.0,26.0,192.4,2
+Knoxville city,TN,202021.0,electrician knoxville,260.0,26.0,192.4,2
+San Francisco city,CA,826079.0,electrician san francisco,260.0,26.0,192.4,2
+Little Rock city,AR,206427.0,electrician little rock,320.0,40.0,192.0,2
+New Orleans city,LA,362154.0,electrician new orleans,320.0,41.0,188.8,2
+Plano city,TX,293028.0,electrician plano,210.0,12.0,184.8,2
+Milwaukee city,WI,562407.0,electrician milwaukee,260.0,29.0,184.6,2
+Oakland city,CA,440838.0,electrician oakland,210.0,13.0,182.7,2
+Columbus city,GA,202171.0,electrician columbus ga,260.0,30.0,182.0,2
+Irving city,TX,257076.0,electrician irving,210.0,14.0,180.6,2
+Lexington-Fayette urban county,KY,329751.0,electrician lexington,260.0,31.0,179.4,2
+Shreveport city,LA,175902.0,electrician shreveport,210.0,16.0,176.4,2
+Surprise city,AZ,175304.0,electrician surprise,210.0,17.0,174.3,2
+Grand Rapids city,MI,201183.0,electrician grand rapids,260.0,33.0,174.2,2
+Arlington CDP,VA,236254.0,electrician arlington va,210.0,18.0,172.2,2
+Irvine city,CA,318764.0,electrician irvine,210.0,18.0,172.2,2
+Huntington Beach city,CA,191451.0,electrician huntington beach,210.0,20.0,168.0,2
+Rancho Cucamonga city,CA,177856.0,electrician rancho cucamonga,170.0,3.0,164.9,2
+Stockton city,CA,324597.0,electrician stockton,210.0,22.0,163.8,2
+Savannah city,GA,149440.0,electrician savannah,210.0,22.0,163.8,2
+Grand Prairie city,TX,209434.0,electrician grand prairie,170.0,6.0,159.8,2
+Macon-Bibb County,GA,157556.0,electrician macon,170.0,7.0,158.1,2
+Aurora city,IL,181505.0,electrician aurora il,210.0,27.0,153.3,2
+Olathe city,KS,150025.0,electrician olathe,170.0,11.0,151.3,2
+Detroit city,MI,649095.0,electrician detroit,210.0,28.0,151.2,2
+North Las Vegas city,NV,296653.0,electrician north las vegas,170.0,13.0,147.9,2
+Fremont city,CA,226442.0,electrician fremont,170.0,14.0,146.2,2
+Tallahassee city,FL,204902.0,electrician tallahassee,260.0,44.0,145.6,2
+Mesquite city,TX,150693.0,electrician mesquite,170.0,16.0,142.8,2
+Sunnyvale city,CA,156577.0,electrician sunnyvale,170.0,17.0,141.1,2
+Amarillo city,TX,205130.0,electrician amarillo,210.0,33.0,140.7,2
+El Paso city,TX,683012.0,electrician el paso,210.0,34.0,138.6,2
+Jersey City city,NJ,302013.0,electrician jersey city,140.0,4.0,134.4,2
+Glendale city,CA,187160.0,electrician glendale ca,140.0,4.0,134.4,2
+Chesapeake city,VA,255332.0,electrician chesapeake,170.0,21.0,134.3,2
+Norfolk city,VA,231013.0,electrician norfolk,170.0,22.0,132.6,2
+Montgomery city,AL,195300.0,electrician montgomery,170.0,22.0,132.6,2
+Salem city,OR,181779.0,electrician salem,140.0,6.0,131.6,2
+Rochester city,NY,206108.0,electrician rochester,170.0,23.0,130.9,2
+Denton city,TX,169431.0,electrician denton,170.0,24.0,129.2,2
+Newark city,NJ,323808.0,electrician newark,140.0,9.0,127.4,2
+Peoria city,AZ,200881.0,electrician peoria,260.0,51.0,127.4,2
+Columbus city,OH,938396.0,electrician columbus oh,170.0,26.0,125.8,2
+Anaheim city,CA,341008.0,electrician anaheim,140.0,11.0,124.6,2
+Augusta-Richmond County consolidated government (balance),GA,201999.0,electrician augusta,140.0,11.0,124.6,2
+Corona city,CA,161734.0,electrician corona,140.0,12.0,123.2,2
+Kansas City city,KS,157805.0,electrician kansas city ks,140.0,12.0,123.2,2
+Henderson city,NV,353289.0,electrician henderson,140.0,15.0,119.0,2
+Gainesville city,FL,148671.0,electrician gainesville,260.0,55.0,117.0,2
+Huntsville city,AL,233627.0,electrician huntsville,170.0,34.0,112.2,2
+Garden Grove city,CA,170455.0,electrician garden grove,110.0,0.0,110.0,2
+Toledo city,OH,263423.0,electrician toledo,170.0,36.0,108.8,2
+Washington city,DC,693645.0,electrician washington,140.0,23.0,107.8,2
+Akron city,OH,189691.0,electrician akron,140.0,26.0,103.6,2
+Santa Ana city,CA,315586.0,electrician santa ana,110.0,9.0,100.1,2
+Murfreesboro city,TN,171178.0,electrician murfreesboro,110.0,10.0,99.0,2
+Pembroke Pines city,FL,176714.0,electrician pembroke pines,110.0,10.0,99.0,2
+Huntington town,NY,205891.0,electrician huntington,110.0,11.0,97.9,2
+Elk Grove city,CA,185007.0,electrician elk grove,110.0,12.0,96.8,2
+Spring Valley CDP,NV,219187.0,electrician spring valley,110.0,14.0,94.6,2
+St. Louis city,MO,278144.0,electrician st. louis,170.0,48.0,88.4,2
+Joliet city,IL,152241.0,electrician joliet,110.0,20.0,88.0,2
+Newport News city,VA,183230.0,electrician newport news,110.0,20.0,88.0,2
+San Bernardino city,CA,222044.0,electrician san bernardino,90.0,5.0,85.5,3
+Lincoln city,NE,301522.0,electrician lincoln,90.0,5.0,85.5,3
+Islip town,NY,340867.0,electrician islip,90.0,7.0,83.7,3
+Madison city,WI,286233.0,electrician madison,140.0,42.0,81.2,2
+Moreno Valley city,CA,214263.0,electrician moreno valley,90.0,13.0,78.3,3
+Fayetteville city,NC,209120.0,electrician fayetteville,90.0,17.0,74.7,3
+Buffalo city,NY,274613.0,electrician buffalo,90.0,18.0,73.8,3
+Worcester city,MA,213862.0,electrician worcester,90.0,18.0,73.8,3
+Modesto city,CA,219652.0,electrician modesto,90.0,20.0,72.0,3
+Oxnard city,CA,199651.0,electrician oxnard,70.0,2.0,68.6,3
+Fontana city,CA,221223.0,electrician fontana,90.0,25.0,67.5,3
+Ontario city,CA,187013.0,electrician ontario,70.0,5.0,66.5,3
+Brookhaven town,NY,496410.0,electrician brookhaven,70.0,8.0,64.4,3
+Yonkers city,NY,212603.0,electrician yonkers,70.0,13.0,60.9,3
+Winston-Salem city,NC,257271.0,electrician winston-salem,70.0,17.0,58.1,3
+Bridgeport city,CT,152273.0,electrician bridgeport,70.0,17.0,58.1,3
+Salinas city,CA,159134.0,electrician salinas,70.0,26.0,51.8,3
+McAllen city,TX,150640.0,electrician mcallen,70.0,31.0,48.3,3
+Wichita city,KS,400987.0,electrician wichita,70.0,33.0,46.9,3
+Hialeah city,FL,230968.0,electrician hialeah,50.0,7.0,46.5,3
+Babylon town,NY,219766.0,electrician babylon,50.0,14.0,43.0,3
+Brownsville city,TX,192957.0,electrician brownsville,50.0,14.0,43.0,3
+Springfield city,MA,154702.0,electrician springfield ma,50.0,18.0,41.0,3
+Hayward city,CA,157113.0,electrician hayward,50.0,21.0,39.5,3
+Killeen city,TX,161883.0,electrician killeen,50.0,22.0,39.0,3
+Paterson city,NJ,161793.0,electrician paterson,40.0,6.0,37.6,3
+Laredo city,TX,269515.0,electrician laredo,50.0,,35.0,3
+Palm Bay city,FL,148092.0,electrician palm bay,40.0,22.0,31.2,3
+Port St. Lucie city,FL,268062.0,electrician port st. lucie,50.0,38.0,31.0,3
+Paradise CDP,NV,185913.0,electrician paradise,30.0,7.0,27.9,3
+St. Petersburg city,FL,264033.0,electrician st. petersburg,30.0,17.0,24.9,3
+Clarksville city,TN,188829.0,electrician clarksville,40.0,38.0,24.8,3
+Providence city,RI,195310.0,electrician providence,30.0,19.0,24.3,3
+St. Paul city,MN,306684.0,electrician st. paul,30.0,21.0,23.7,3
+Mobile city,AL,200824.0,electrician mobile,30.0,35.0,19.5,3
+Hempstead town,NY,795734.0,electrician hempstead,20.0,,14.0,3
+Oyster Bay town,NY,301115.0,electrician oyster bay,20.0,,14.0,3
+Palmdale city,CA,161845.0,electrician palmdale,20.0,,14.0,3
+Sunrise Manor CDP,NV,200218.0,electrician sunrise manor,10.0,,7.0,3
+Enterprise CDP,NV,240464.0,electrician enterprise,10.0,,7.0,3
+North Hempstead town,NY,238982.0,electrician north hempstead,0.0,,0.0,3
+Ramapo town,NY,161564.0,electrician ramapo,,,0.0,3

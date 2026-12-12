@@ -1,0 +1,28 @@
+slug,name,primary,pv,pkd,secondary,cluster,priority,build,order
+generator-installation,Generator installation,generator installation,60500,21,"whole house generator installation (6,600); generac installation (2,400)",69500,47795.0,3,0
+emergency-electrician,Emergency electrician,emergency electrician,33100,12,"emergency electrician near me (27,100); 24 hour electrician (12,100)",72300,29128.0,3,1
+ev-charger-installation,EV charger installation,ev charger installation,40500,40,"home ev charger installation (2,400); ev charger installation cost (1,900)",44800,24300.0,3,2
+electrical-repair,Electrical repair and troubleshooting,electrical repair,27100,19,"electrical repair near me (14,800); electrical troubleshooting (2,400); electrician repair (590)",44890,21951.0,3,3
+electrical-panel-upgrade,Electrical panel upgrades,electrical panel upgrade,14800,50,"electrical panel upgrade (14,800); panel upgrade (3,600); panel upgrade cost (320)",28620,6732.0,3,4
+house-rewiring,House rewiring,rewiring a house,2400,24,"cost to rewire a house (1,600); house rewiring (480); whole house rewire (210)",4690,1824.0,3,5
+ceiling-fan-installation,Ceiling fan installation,ceiling fan installation,49500,38,"ceiling fan installation cost (2,900); install ceiling fan (2,900)",55300,30690.0,3b,6
+outlet-installation,Outlet and GFCI installation,outlet installation,2900,41,"outlet replacement (22,200); outlet installation (2,900); electrical outlet installation (2,900)",61100,22177.0,3b,7
+outdoor-lighting,Outdoor and landscape lighting,outdoor lighting,33100,45,"landscape lighting installation (6,600); outdoor lighting installation (5,400)",45100,18205.0,3b,8
+lighting-installation,Lighting installation,recessed lighting installation,22200,36,"lighting installation (5,400); light fixture installation (5,400)",33000,14208.0,3b,9
+surge-protection,Surge protection and grounding,whole house surge protector,14800,32,"surge protection (6,600); whole house surge protector installation (2,900)",24300,10064.0,3b,10
+commercial-electrician,Commercial electrician,commercial electrician,9900,27,"commercial electrician near me (2,900); commercial electrical contractor (1,900)",14700,7227.0,3b,11
+smart-home-installation,Smart home installation,smart home installation,12100,43,"home automation installation (1,300); smart home electrician (480)",13880,6897.0,3c,12
+hvac-electrical,HVAC and heating electrical,hvac electrician,480,9,hvac electrician (480); ac electrical wiring (20),7100,3630.0,3c,13
+industrial-electrician,Industrial electrician,industrial electrician,4400,19,"industrial electrical contractor (1,000); industrial electrician near me (720)",6120,3564.0,3c,14
+energy-efficiency,Energy efficiency and electrification,home energy audit,5400,40,"energy efficient lighting (3,600); home electrification (390)",9390,3240.0,3c,15
+smoke-detector-installation,Smoke detectors and life safety,smoke detector installation,4400,39,"smoke detector replacement (2,400); hardwired smoke detector installation (50)",6850,2684.0,3c,16
+solar-electrical,Solar and battery electrical,solar battery installation,3600,30,solar electrician (720); solar panel electrician (140),4460,2520.0,3c,17
+low-voltage-wiring,Low-voltage and data wiring,low voltage electrician,2900,23,"low voltage wiring (1,900); ethernet wiring installation (40)",4840,2233.0,3d,18
+electrical-maintenance,Electrical maintenance,electrical maintenance,2900,24,electrical maintenance services (720); electrical preventive maintenance (480),4100,2204.0,3d,19
+electrical-inspection,Electrical inspection,electrical inspection,2400,28,"home electrical inspection (1,300); electrical inspection cost (480)",4180,1728.0,3d,20
+electrical-service-upgrade,Service and meter upgrades,electrical service upgrade,1300,14,meter base replacement (260); service upgrade electrical (40),1600,1118.0,3d,21
+pool-hot-tub-electrical,"Pool, spa and outdoor structures",hot tub electrical installation,1000,21,pool electrician (880); hot tub electrician (720),2600,790.0,3d,22
+light-switch-installation,Switches and dimmers,light switch replacement,1300,41,"light switch installation (1,000); dimmer switch installation (590)",2890,767.0,3d,23
+dedicated-circuits,Appliance and dedicated circuits,dedicated circuit,590,1,240v outlet installation (480); dedicated circuit installation (260),1330,584.1,3e,24
+remodel-electrical,Remodel and new construction electrical,new construction electrician,390,2,remodel electrician (90); kitchen remodel electrician (70),550,382.2,3e,25
+specialty-electrical,Specialty electrical,mobile home electrician,390,12,rv hookup installation (140); farm electrician (20),550,343.2,3e,26

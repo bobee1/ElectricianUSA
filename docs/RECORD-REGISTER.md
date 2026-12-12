@@ -27,4 +27,9 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 21 | 2026-12-12 | 1 | Owner decisions: 24/7 yes, 10+ years yes, own-business call line; area contractor's license checked on the job | Done | site.json availability/years set; audit banned list updated |
 | 22 | 2026-12-12 | 1 | Wording updated to "connects you with licensed local electrical contractors" | Done | Home, About, Contact, Terms, Disclaimer (How BrightWyre works), Privacy, Editorial, footer, schema |
 | 23 | 2026-12-12 | 1 | Re-audit | Done | PASS 0 issues; home 1,798 words; readability PASS |
-| 24 | — | 2 | Research and site plan for owner approval | Planned | Competitor benchmarks, city waves, keyword map |
+| 24 | 2026-12-12 | 2 | Semrush head terms and hub keywords (95 phrases) | Done | `research/04-hub-and-head-terms-semrush-ui.tsv`; "electrical services" 33,100 KD 5 |
+| 25 | 2026-12-12 | 2 | Keyword map for 27 hubs, build order 3/3b–3e | Done | `research/02-service-hub-keyword-map.csv` |
+| 26 | 2026-12-12 | 2 | "electrician {city}" for 200 largest cities; waves scored | Done | 159 cities 100+/mo; wave 1 = 30; `research/03-city-demand-top200.csv` |
+| 27 | 2026-12-12 | 2 | Semrush SERP top 10 for 6 Build 3 keywords; 10 competitor pages benchmarked | Done | `research/05-competitor-benchmarks-build3.csv`; SEO Writing Assistant locked, lengths estimated |
+| 28 | 2026-12-12 | 2 | Site plan doc for owner approval | Done | https://claude.ai/artifact/9AmgCDRvRhgr36EVzfK31F |
+| 29 | — | 3 | Services hub + 6 service pages | Planned | After plan approval |

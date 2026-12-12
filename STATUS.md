@@ -5,14 +5,22 @@ Rules: "Local Service Site SEO Criteria & AI Prompt" (https://claude.ai/artifact
 Plan: "Nationwide Electrician Local Services Site — Build Plan" (https://claude.ai/artifact/4J7FJgbPEGX4g5cFcenm3N).
 Full step log: [docs/RECORD-REGISTER.md](docs/RECORD-REGISTER.md).
 
-Last updated: 2026-12-12 (Build 1 — phase 1 done; owner decisions applied)
+Last updated: 2026-12-12 (Build 2 — research and site plan done; waiting for owner approval)
 
 ## Previous
 - Build plan written (2026-11-16): one national brand, gated city waves, doorway-page safeguards, Cloudflare hosting.
 - Service taxonomy (2026-12-11): 27 services, 184 micro-services, 466 nano-services, with Semrush US volume, KD, CPC and intent for all 650 phrases (Semrush website, Bulk Analysis). Files: `docs/Electrician_Services_Keyword_Taxonomy.xlsx`, `research/01-service-keywords-semrush-ui.tsv`.
 - City list (2026-12-11): 8,361 U.S. places with 5,000+ residents (4,900 incorporated, 1,559 towns/townships, 1,902 CDPs), comparing Census PEP Vintage 2025, the 2020 base and ACS 5-year 2019-2023 and 2020-2024. File: `docs/USA_Cities_5000plus_Population_Sources.xlsx`.
 
-## Current — Build 1: site foundation, core pages and legal pages (done)
+## Current — Build 2: research and site plan (done, awaiting approval)
+- **Plan doc:** "BrightWyre Site Plan — Build 2 Research" (https://claude.ai/artifact/9AmgCDRvRhgr36EVzfK31F).
+- **Head terms:** "electrical services" 33,100/mo at KD 5 becomes the home primary; "electrician near me" 301,000 (KD 40) is the target for home and every city page.
+- **Keyword map:** primary + secondary keywords for all 27 hubs, build batches 3, 3b–3e (`research/02-service-hub-keyword-map.csv`).
+- **SERPs:** Semrush top 10 for the 6 Build 3 keywords; 10 competitor pages benchmarked (`research/05-competitor-benchmarks-build3.csv`). Length targets 1,300–2,000 words.
+- **Cities:** "electrician {city}" checked for the 200 largest cities; 159 have 100+ searches. Wave 1 = 30 cities by volume × (100 − KD) (`research/03-city-demand-top200.csv`).
+
+## Previous builds
+### Build 1: site foundation, core pages and legal pages (done)
 - **Brand:** BrightWyre; logo set (house + lightning bolt mark, "Bright" + "Wyre" wordmark), app icons, favicon, social image. Design system "Midnight + Volt": #1b1f4b, #facc15 call buttons with dark text, #a16207 amber, #3341b0 links.
 - **Engine:** forked from PipeMend's generator (`build.py`), rebranded; audit, readability and site-audit scripts; Cloudflare `_headers` (security headers, CSP, `pages.dev` noindex) and `_redirects`; contact-form function (Resend).
 - **Photos:** 5 Pexels photos cropped 3:2 and converted to WebP at 1200/800/480 px (largest 106 KB), each used on one page only. List: `src/photos.json`.
@@ -26,12 +34,11 @@ Last updated: 2026-12-12 (Build 1 — phase 1 done; owner decisions applied)
 ## Coming
 | Build | Scope | Needs from owner |
 | --- | --- | --- |
-| 2 | Research and site plan: Semrush top-10 SERPs and competitor page benchmarks for the main service keywords; "electrician + city" volume and KD for the largest cities; city waves scored from the 8,361-place list; keyword map and URL plan for the 27 service hubs. Plan doc for approval. | Approve the plan |
-| 3 | Services hub + first 6 service pages (emergency electrician, electrical repair, panel upgrade, EV charger installation, house rewiring, generator installation) | — |
+| 3 | Services hub + first 6 service pages (generator installation, emergency electrician, EV charger installation, electrical repair, panel upgrade, house rewiring); home title to lead with "Electrical Services" | Approve the Build 2 plan |
 | 3b–3e | Remaining 21 service hub pages, 6 per build | — |
 | 4 | Locations hub + 51 state pages (licensing board, NEC edition adopted, housing age, utilities, storm risk) | — |
 | 5 | Guides hub, glossary (50+ terms), first guides from the informational keywords (breaker keeps tripping, lights flickering, aluminum wiring, panel cost factors…) | — |
-| 6+ | Wave 1 city pages in batches of 10, then micro-service pages (184) in batches | — |
+| 6+ | Wave 1 city pages (30) in batches of 10, then wave 2 (129), then micro-service pages (184) in batches | — |
 | Launch | Buy domain, connect Cloudflare Pages, real toll-free number, email + Resend keys, Search Console and GA4 | Domain, number, email, keys |
 
 ## Open items / decisions needed
