@@ -1,0 +1,651 @@
+keyword	volume_us	kd	cpc_usd	intent
+emergency electrician near me	27100	16	19.55
+circuit breaker replacement	22200	43	3.69	I
+24 hour electrician	12100	13	21.65	C
+electrical panel replacement	9900	32	7.25	C
+breaker keeps tripping	4400	20	3.44	I
+circuit breaker keeps tripping	3600	11	3.44	I
+lights flickering in house	3600	16	1.08	I
+panel upgrade	3600	41	8.25	C
+breaker box replacement	2400	27	7.25
+electrical troubleshooting	2400	6	0.00	I
+ground fault	1900	16	1.96	I
+aluminum wiring	1600	25	0.78	I
+fuse box replacement	1600	11	5.05	C
+gfci keeps tripping	1300	16	1.96	I
+open neutral	1300	27	3.76	I
+alumiconn	720	22	0.55
+breaker won't reset	720	18	4.16	I
+fuse replacement	720	23	1.39	C
+backstab outlet	590	20	0.00	I
+blown fuse in house	590	29	10.61	I
+challenger panel	590	17	4.94	I
+electrical burning smell	480	4	0.00	I
+fuse box repair	480	0	3.07	I
+lights dim when ac turns on	480	11	0.00	I
+outlet sparks when plugging in	480	11	0.00	I
+subpanel installation	480	28	4.25	I
+light switch buzzing	390	5	0.00	I
+copalum	320	15	0.86	I
+electrical wire splice	260	24	0.48	I
+garage subpanel	260	6	0.61	I
+short circuit repair	260	30	0.00	N
+breaker buzzing	210	23	6.36	I
+how to find a short circuit	210	18	0.23	I
+outlet buzzing	210	3	0.00	I
+electrical panel buzzing	170	22	5.57	I
+power out in one room	170	39	5.39	I
+getting shocked by light switch	140	4	0.00	I
+hot outlet	140	4	0.00	I
+melted electrical wire	140	16	0.00	I
+outlets not working in one room	140	11	1.33	I
+power out in half of house	140	8	3.42	I
+sparking outlet	110	12	1.06	I
+water in electrical panel	110	12	0.00	I
+light fixture buzzing	90	14	0.12	I
+loose electrical connection	90	20	0.00	I
+main breaker tripped	90	25	10.75	I
+zinsco panel replacement	90	7	9.44	I
+100 amp to 200 amp upgrade	70	4	6.71	I
+co/alr outlet	70	22	0.41	I
+dimmer switch hot	70	12	0.00	I
+electrical code violations	70	23	0.00	I
+outlet hot to touch	70	3	0.00	I
+tree on power line to house	70	19	0.00	I
+weatherhead repair	70	6	5.64	I
+weekend electrician	70	25	15.70	C
+electrical buzzing sound	50	19	1.31	I
+federal pacific panel replacement	50	2	5.65	I
+lights dim when appliance turns on	50	11	0.00	I
+voltage fluctuation in house	50	1	0.00	I
+400 amp service upgrade	40	5	0.00	I
+circuit breaker hot	40	11	0.00	I
+electrical panel relocation	40	16	6.84	I
+light switch hot	40	n/a	0.00
+light switch sparking	40	10	0.00	I
+fire damage electrical repair	30	5	40.01	C
+low voltage in house	30	17	3.74	I
+60 amp to 100 amp upgrade	20	n/a	0.00
+basement subpanel	20	n/a	0.00
+electric meter sparking	20	n/a	0.00
+electrical make safe	20	n/a	0.00
+electrical panel sparking	20	n/a	0.00
+emergency electrician open now	20	n/a	40.08
+flooded electrical outlets	20	n/a	0.00
+half house no power	20	n/a	3.36
+high voltage in house	20	n/a	0.00
+lightning strike house electrical damage	20	n/a	0.00
+open splice electrical	20	n/a	0.00
+outlet burning smell	20	n/a	0.00
+power out in whole house	20	n/a	0.00
+lights flickering whole house	10	n/a	1.24
+power outage in house electrician	10	n/a	0.00
+electrical panel burning smell	0	n/a	0.00
+electrical shock from outlet	0	n/a	0.00
+intermittent power outlet	0	n/a	0.00
+led lights flickering with dimmer	0	n/a	0.17
+mice chewed wires	0	n/a	0.59
+missing junction box cover	0	n/a	0.00
+rodent damage electrical wiring	0	n/a	0.00
+service drop repair	0	n/a	0.00
+storm damage electrician	0	n/a	0.00
+electrician power restoration
+light fixture burning smell
+getting shocked by appliance
+shock from faucet
+power line down to house
+rewire damaged circuit
+fix diy electrical work
+wrong wire gauge for breaker
+fuse box to breaker box conversion
+move electrical panel inside
+gfci outlet installation	33100	33	1.72	I
+junction box	27100	56	0.63
+outlet replacement	22200	44	2.57	I
+gfci breaker	14800	32	0.52	I
+afci breaker	12100	23	0.67	I
+circuit breaker finder	12100	33	0.32	IC
+wiremold	8100	39	1.26
+recessed outlet	5400	21	0.68	I
+smart outlet	4400	41	0.51	C
+span panel	4400	27	0.61	IT
+usb outlet	4400	21	0.48
+floor outlet	3600	24	1.07
+smart electrical panel	3600	34	1.62	C
+tamper resistant outlet	3600	18	0.49	I
+bx cable	2900	23	0.63	I
+outlet installation	2900	41	6.72
+ac disconnect	2400	28	0.53	C
+outdoor gfci outlet	2400	27	0.32	I
+underground electrical wire	2400	23	0.40
+afci outlet	1900	22	0.45	IC
+ground rod installation	1900	26	3.98	I
+outlet not working	1900	2	1.82	I
+pop up outlet	1900	16	1.23
+usb c outlet	1900	42	0.44	C
+cloth wiring	1600	27	0.72	I
+cost to rewire a house	1600	28	2.84	I
+electrical service upgrade	1300	14	9.29	I
+stove outlet	1300	25	0.60	I
+tandem breaker	1300	22	0.64	IC
+afci receptacle	1000	29	0.47	IC
+panel schedule	1000	18	2.30	I
+box extender	880	17	0.21	IT
+dual function breaker	880	8	0.96	I
+multi wire branch circuit	880	13	0.00	I
+weather resistant outlet	880	28	0.48	IC
+dedicated circuit	590	1	9.52
+ungrounded outlets	590	17	1.02	I
+240v outlet installation	480	27	7.58	I
+burnt outlet	480	0	17.82	I
+electrical conduit installation	480	33	11.02	I
+electrical panel maintenance	480	11	16.11	C
+install new outlet	480	32	6.83	I
+knob and tube wiring replacement	480	13	7.62	I
+circuit tracing	390	38	0.37	I
+electrical load calculation	390	17	3.14	I
+electrical panel cover replacement	390	31	0.90	I
+junction box installation	320	21	9.23	I
+loose outlet	320	7	0.65	I
+residential load calculation	320	14	2.93	I
+add outlet	260	43	4.51	I
+breaker box labeling	260	27	0.61	I
+electric meter repair	260	4	11.26	C
+main disconnect	260	13	0.00	I
+meter bank	260	19	0.00	I
+meter base replacement	260	6	7.47	IC
+grounding outlets	210	24	0.81	I
+knob and tube insurance	210	8	15.35	I
+running wire through walls	210	5	1.59	I
+whole house rewire	210	8	5.55	I
+underground electrical service	170	9	12.79	I
+how to test gfci	140	26	0.03	I
+kitchen gfci	140	9	0.73	I
+load shedding device	140	10	1.15	I
+main disconnect switch	140	3	0.65	I
+rewiring an old house	140	5	5.85	I
+bathroom gfci	110	21	0.40	I
+electrical trenching	110	28	3.92	I
+ev load management	110	23	4.49	I
+knob and tube removal	110	8	11.50	I
+rewire house	110	2	5.24	I
+breaker installation	90	39	7.48	I
+buried junction box	90	12	1.09	I
+running electricity to shed	70	29	5.35	I
+meter socket replacement	50	17	6.32	I
+move electrical outlet	50	14	7.08	I
+garage gfci	40	6	0.55	I
+house grounding	40	6	0.00	I
+240v circuit installation	30	n/a	0.00
+running power to detached garage	30	n/a	4.29
+add 20 amp circuit	20	n/a	0.00
+dryer outlet installation	20	n/a	9.30
+knob and tube inspection	20	n/a	10.44
+lamp post wiring	20	n/a	0.51
+meter pull	20	n/a	0.00
+outdoor emergency disconnect	20	n/a	0.00
+partial rewire	20	n/a	0.00
+run electrical wire	20	n/a	0.00
+running electrical wire in attic	20	n/a	0.00
+rust in electrical panel	20	n/a	0.00
+subpanel feeder wire size	20	n/a	0.00
+electrical panel thermal imaging	10	n/a	3.16
+adu subpanel	0	n/a	0.00
+old wiring replacement	0	n/a	0.00
+barn subpanel
+overhead electrical service upgrade
+service mast replacement
+service entrance cable replacement
+electrical panel torque
+add new circuit
+afci breaker upgrade
+christmas light installation	33100	41	6.22	C
+recessed lighting installation	22200	36	0.00	I
+can lights	18100	36	0.57	C
+permanent christmas lights	18100	24	2.72	C
+3 way switch	14800	29	0.47	I
+lutron caseta	12100	26	0.66
+single pole switch	8100	26	0.40	I
+4 way switch	6600	27	0.47	I
+landscape lighting installation	6600	53	6.34	C
+led dimmer switch	6600	30	0.32
+flush mount light	5400	34	1.01	I
+light fixture installation	5400	55	6.19	I
+motion sensor light switch	5400	37	0.32	C
+outdoor lighting installation	5400	44	7.68	T
+soffit lighting	5400	9	0.89	I
+canless recessed lighting	4400	25	0.00	C
+cove lighting	4400	12	1.43	I
+deck lighting	4400	24	0.71
+driveway lights	4400	21	0.77
+outdoor outlet cover	4400	26	0.26	I
+dusk to dawn light	3600	21	0.31	C
+lighting design	3600	58	2.10	N
+pool light replacement	3600	14	2.52	IC
+timer switch	3600	20	0.36
+under cabinet led lighting	3600	20	0.68	C
+wall pack lights	3600	12	2.24
+bathroom fan timer switch	2900	28	0.35	I
+landscape lighting transformer	2900	7	0.89	C
+outdoor light timer	2900	8	0.28	C
+pathway lighting	2900	23	1.12	C
+30 amp rv outlet	2400	8	0.44	IT
+smart dimmer switch	2400	26	0.71	C
+christmas light installers near me	1900	38	0.00	T
+kitchen island pendant lights	1900	21	0.86	I
+chandelier installation	1600	29	9.87	I
+parking lot lighting	1600	23	8.41	C
+switched outlet	1600	27	0.55	I
+led retrofit	1300	11	1.09	I
+light switch replacement	1300	41	1.80	IC
+pond lights	1300	22	0.54	IC
+pool light repair	1300	10	6.43
+retaining wall lights	1300	13	1.12
+light switch installation	1000	26	3.70	I
+occupancy sensor switch	1000	13	0.74	I
+paver lights	1000	14	1.96	I
+picture lighting	1000	24	0.00	I
+stair lighting	1000	15	0.99	I
+toe kick lighting	1000	17	1.26	I
+deck step lights	880	13	0.75	I
+fan and light switch	880	13	0.45	C
+motion sensor flood light	880	28	0.71	C
+welder outlet	880	27	0.69	I
+ballast bypass	720	18	0.25	I
+landscape lighting repair	720	4	8.50	C
+remodel can lights	720	26	0.56	IC
+smart switch no neutral	720	14	0.56	I
+dimmer switch installation	590	40	1.24	I
+emergency light fixture	590	5	2.95	I
+z wave switch	590	11	0.64	C
+chandelier lift	480	6	1.27	I
+soffit outlet	480	24	0.22	I
+astronomical timer	390	4	0.72	I
+fluorescent to led conversion	390	13	0.31	I
+lighting plan	390	24	4.51	I
+monorail lighting	390	6	0.86	IC
+track lighting installation	390	24	7.78	I
+under cabinet lighting installation	390	30	3.26	C
+ceiling light installation	320	39	0.00	I
+motion sensor hallway light	320	24	0.36	IC
+outdoor outlet installation	320	36	5.74	I
+replace 2 prong outlet with 3 prong	320	18	1.46	I
+2 prong to 3 prong outlet	260	23	0.23	I
+outdoor outlet post	260	4	0.51	IC
+smart switch installation	260	31	2.99	I
+stair step lights	260	12	0.93	I
+emergency lighting installation	210	17	8.61	C
+in ground well lights	210	9	2.53	C
+pendant light installation	210	18	2.51	C
+exit sign installation	170	14	8.33	IT
+flood light installation	170	32	7.89	C
+uplighting trees	170	10	0.98	I
+emergency lighting testing	140	24	3.50	I
+lamp post installation	140	9	3.60	I
+closet light switch	110	24	0.30	I
+led strip lights installation	110	27	2.53	I
+title 24 lighting	110	17	1.59	I
+motion sensor light installation	90	21	8.40	C
+outdoor outlet for christmas lights	90	22	0.00	IC
+recessed light conversion	90	28	0.43	T
+move light switch	70	18	4.04	IC
+porch light installation	50	23	5.42	I
+sconce installation	50	27	5.30	I
+vanity light installation	50	32	3.05	I
+add light switch	40	25	1.15	I
+high ceiling chandelier installation	40	15	16.31	I
+nema 14-50 installation	30	n/a	6.98
+floodlight camera installation	20	n/a	7.79
+gfci on ungrounded outlet	20	n/a	0.00
+outdoor kitchen electrical	10	n/a	2.04
+patio string lights installation	10	n/a	0.00
+ceiling fan installation	49500	38	6.54	C
+ev charger installation	40500	40	10.07	I
+attic fan installation	33100	39	5.97	I
+whole house fan	14800	41	1.74	I
+whole house surge protector	14800	32	0.75
+generator repair	12100	1	7.66
+bathroom fan replacement	9900	45	1.35	IC
+outdoor ceiling fan	9900	32	0.59
+generator interlock kit	6600	33	0.56
+off grid solar system	6600	24	1.40	C
+solar attic fan	6600	18	0.00
+whole house generator installation	6600	35	6.95	C
+ceiling fan repair	5400	22	7.13	I
+garage exhaust fan	5400	19	0.53
+ground rod	5400	28	0.49	C
+home battery backup	5400	52	2.16	IC
+whole house generator cost	5400	30	2.16	I
+ceiling fan box	4400	24	0.29	I
+ceiling fan light kit	4400	27	0.30	C
+manual transfer switch	4400	21	0.56	T
+tesla wall connector installation	4400	30	7.01	I
+automatic transfer switch	3600	38	1.29	I
+bathroom exhaust fan installation	3600	48	5.53	I
+enphase battery	3600	34	2.56
+solar battery installation	3600	30	11.20	C
+surge protector outlet	3600	31	0.44
+ufer ground	3600	10	0.00	I
+garage ceiling fan	2900	13	0.53
+install ceiling fan	2900	46	6.54	I
+lightning protection system	2900	50	2.53	I
+range hood installation	2900	39	3.47
+solar panel repair	2900	18	7.46
+electrical inspection	2400	28	9.76
+generac installation	2400	38	6.26	I
+inline duct fan	2400	19	0.42	I
+residential wind turbine	2400	15	0.64	I
+ev charger installation cost	1900	26	4.04	I
+generator inlet box	1900	22	0.48	IC
+lightning rod installation	1900	35	3.48	C
+franklin battery	1600	24	2.42	NC
+humidity sensing bathroom fan	1600	32	0.56	I
+gable fan	1300	34	0.61	I
+generac maintenance	1300	32	6.84	I
+home electrical safety inspection	1300	7	7.81	I
+tesla powerwall installation	1300	43	12.62	I
+ev charger repair	1000	11	9.60	I
+ev charger tax credit	1000	50	2.56	I
+level 2 charger installation	1000	36	6.01	I
+ceiling fan wobble	720	23	0.02	I
+solar electrician	720	6	0.00	C
+surge protection outlet	720	30	0.41	IC
+ceiling fan remote not working	590	15	1.27	I
+electrical bonding	590	28	5.26	I
+ev charger rebate	590	56	2.20	I
+kohler generator installation	590	20	6.36	I
+load bank testing	590	6	4.30	I
+solar panel removal and reinstall	590	3	10.90	I
+pool bonding	480	18	1.38	I
+ups for home	480	53	0.83	IC
+generator hookup	390	30	2.09	I
+grounding system	390	20	1.11	I
+outdoor ev charger installation	390	16	0.00	C
+transfer switch installation	390	36	4.68	I
+dual ev charger	320	23	1.10	C
+csst bonding	260	8	0.00	I
+ev charger pedestal	260	8	1.52	IC
+solar inverter installation	260	6	6.49	C
+commercial ev charging installation	210	17	31.22	I
+ups installation	210	1	8.73	I
+workplace ev charging	210	36	6.10	I
+solar rapid shutdown	170	13	0.80	I
+what size generator for house	170	35	0.67	I
+ac coupled battery	140	6	2.48	IC
+replace light with ceiling fan	140	13	0.00	I
+lightning protection inspection	110	15	6.24	I
+service rated transfer switch	110	2	1.34	IC
+critical loads panel	90	5	1.49	I
+solar inverter replacement	90	5	4.71	IC
+240v outlet for ev	70	23	1.91	I
+ev charger permit	50	24	4.59	I
+meter surge protector	50	11	0.61	I
+surge protector panel	50	26	0.58	I
+dc fast charger installation	40	22	3.20	I
+generac won't start	40	15	2.49	I
+ground resistance test	40	13	1.32	I
+high ceiling fan installation	40	30	5.22	I
+remove solar panels for roof replacement	30	n/a	0.00
+chargepoint home installation	20	n/a	3.42
+dcc ev	20	n/a	0.00
+electric patio heater installation	20	n/a	0.00
+electrical inspection before buying house	20	n/a	0.00
+ev charger circuit	20	n/a	0.00
+ev charger not working	20	n/a	10.58
+main breaker derate	20	n/a	0.00
+panel upgrade for ev charger	20	n/a	0.00
+supply side tap	20	n/a	0.00
+water pipe bonding	20	n/a	0.00
+rental property electrical inspection	10	n/a	0.00
+ev power sharing	0	n/a	0.00
+panel upgrade for solar	0	n/a	0.00
+doorbell transformer	18100	29	0.42	I
+home automation	18100	64	3.76
+motorized blinds	18100	47	4.34	IC
+well pump pressure switch	18100	23	0.41	I
+baseboard heater	14800	28	0.82
+nfpa 70e	14800	49	2.17	I
+smart garage door opener	12100	51	0.82	IC
+smart home installation	12100	43	7.71	C
+doorbell chime	8100	37	0.61	I
+tv mounting	8100	44	1.47
+control4	6600	37	3.54	I
+heated driveway	6600	27	1.73	IC
+home elevator	6600	26	2.56	C
+interconnected smoke detectors	6600	19	1.60
+ring doorbell installation	6600	46	3.28	I
+security camera installation	6600	12	12.17	C
+thermostat installation	6600	45	11.59	C
+dryer outlet	5400	28	0.54	I
+sewage ejector pump	5400	14	2.86	I
+smart smoke detector	5400	41	1.73
+fire alarm installation	4400	20	9.54	T
+fire alarm panel	4400	26	7.34	I
+carbon monoxide detector installation	3600	36	3.68	I
+emporia vue	3600	31	0.97
+ac disconnect box	2900	25	0.39	IC
+electric water heater installation	2900	49	7.88	T
+fire alarm inspection	2900	8	6.39	C
+heat pump water heater installation	2900	27	8.28
+megger test	2900	33	0.74	I
+phase converter	2900	11	2.05	C
+arc flash study	2400	4	4.55	I
+c wire	2400	28	0.39	I
+dehumidifier installation	2400	18	7.40
+sense energy monitor	2400	29	1.01	I
+smoke detector replacement	2400	32	4.34	I
+electric radiant floor heating	1900	10	2.52	I
+line voltage thermostat	1900	17	0.60
+pipe heat tape	1900	31	0.49	IC
+fiber optic installation	1600	30	6.61	I
+home energy monitor	1600	37	0.98	IC
+roof heat cable	1600	35	0.75	C
+stair lift installation	1600	20	8.49	C
+electrical plans	1300	14	10.94	I
+erv installation	1300	27	8.03	I
+induction cooktop installation	1300	28	5.28	I
+smart lock installation	1300	33	6.64	I
+doorbell installation	1000	46	7.39	I
+lutron ra3	1000	28	1.66	I
+over the range microwave installation	1000	31	1.61	I
+tankless electric water heater installation	1000	28	8.40	I
+wall oven installation	720	40	3.19	I
+commercial electrical inspection	590	13	8.74	C
+electric water heater wiring	590	41	7.29	I
+washer outlet	590	10	1.01	C
+electric stove installation	480	35	3.90	C
+electrical permit	480	50	5.98	I
+garbage disposal wiring	480	25	1.04
+well pump wiring	480	8	0.87
+heat pump wiring	390	35	8.46	I
+furnace wiring	320	11	0.40	I
+heat tape installation	320	22	8.85	I
+infrared electrical inspection	320	2	5.57	IC
+power quality analysis	320	12	2.23	I
+smart lighting installation	320	20	5.56	C
+cooktop installation	260	25	5.34	I
+home theater wiring	260	14	2.02	I
+intercom installation	260	33	14.79	I
+electrical code compliance	210	10	0.00	I
+smart home setup	210	37	5.97	I
+electric wall heater installation	170	24	0.00	I
+sump pump outlet	170	6	8.51	IC
+air compressor wiring	140	24	0.00	I
+electric baseboard heater installation	140	14	8.22	I
+mini split electrical	140	25	2.55	I
+poe camera installation	140	4	5.97	I
+dishwasher electrical	110	16	0.61	I
+electrical permit cost	110	20	0.00	I
+kitchen electrical	110	26	0.49	I
+structured media panel	110	9	0.57	I
+in ceiling speaker installation	90	32	3.26	I
+phone jack repair	90	26	0.00	I
+dryer circuit	70	7	0.00	I
+whole home lighting control	70	16	1.68	IC
+cat6 installation	50	18	4.65	I
+coax installation	50	27	0.00	I
+hardwired smoke detector installation	50	27	5.81	I
+thermal imaging electrical	50	10	2.42	I
+ethernet wiring installation	40	20	5.21	I
+ac electrical wiring	20	n/a	0.00
+electrical inspection for insurance	20	n/a	0.00
+kiln wiring	20	n/a	0.34
+poe installation	20	n/a	7.49
+wifi access point installation	20	n/a	0.00
+workshop electrical	20	n/a	0.00
+ethernet jack installation	10	n/a	5.98
+home inspection electrical repairs	0	n/a	0.00
+home office electrical
+dedicated circuit for computer
+motorized shades wiring
+tv mounting with outlet
+control panel	18100	28	2.42	I
+commercial electrician	9900	27	16.68
+commercial lighting	8100	34	3.05	C
+plc programming	8100	50	2.08	I
+switchgear	8100	31	5.66	I
+cable tray	6600	35	8.07	C
+pond pump	5400	24	0.73	I
+industrial electrician	4400	19	6.96	C
+burglar alarm	2900	33	14.72	C
+alarm system installation	2400	30	16.92	C
+dock lights	2400	14	1.77	C
+electric strike	2400	10	2.40	I
+access control installation	1900	30	13.98	I
+busway	1900	33	0.00	I
+heated bathroom floor	1900	22	1.71	I
+high bay lighting	1900	18	3.62
+shore power	1900	17	0.65	I
+soft starter	1900	40	0.00	I
+nurse call system	1600	26	11.65	IC
+old work box	1600	23	0.31	IC
+sign repair	1600	9	5.65	C
+temporary power pole	1600	6	2.55	I
+electrical rough in	1300	20	14.37	I
+floor box	1300	13	1.66	I
+motor control center	1300	28	3.47	I
+pool automation	1300	19	1.37	I
+hot tub electrical installation	1000	21	2.79	I
+lighting control system	1000	44	1.37	I
+class 1 div 1	880	11	2.95	I
+motor repair	880	4	2.66	C
+pool electrician	880	3	10.65	C
+kitchen island outlet	720	17	0.88
+pergola lighting	720	10	1.00	I
+circuit breaker testing	480	7	0.72	I
+electrical preventive maintenance	480	18	10.38	I
+garage outlet	480	43	0.18	N
+high voltage electrician	480	20	9.56	C
+residential electrical contractor	480	9	14.59	C
+church lighting	390	12	1.52	I
+gate opener installation	390	26	7.11	C
+new construction electrician	390	2	7.65	C
+attic light	320	21	0.53	IC
+fish wire through wall	320	14	0.31	I
+industrial electrical maintenance	320	10	6.07	C
+commercial electrical maintenance	260	3	0.00	C
+pool pump wiring	260	31	1.02	I
+hot tub gfci disconnect	210	15	0.28	C
+basement wiring	170	18	5.77	I
+office electrical	170	8	0.00	I
+transformer installation	170	20	8.02	I
+vfd installation	170	6	6.35	I
+electrical trim out	140	14	20.14	I
+shed wiring	140	14	2.72	I
+kitchen lighting installation	110	34	9.18	C
+led sign installation	110	27	6.07	I
+office electrical wiring	110	25	0.00	I
+restaurant electrician	110	3	25.36	C
+temporary power for construction	110	9	3.58	I
+electrical service disconnect	90	36	6.80	I
+emergency call system	90	0	5.95	I
+event power distribution	90	0	0.00	IC
+garage wiring	90	6	4.29	I
+sign electrician	90	17	3.38	I
+basement electrical	70	3	6.31	I
+explosion proof electrical	70	13	3.55	I
+high voltage splicing	70	23	0.00	I
+kitchen remodel electrician	70	4	0.00	C
+towel warmer installation	70	30	0.00	I
+bathroom electrical	50	6	0.00	I
+electric pole installation	50	26	5.38	I
+irrigation controller wiring	50	33	0.51	I
+overhead service drop	50	n/a	0.00
+dock electrical	40	3	9.32	I
+electrical mast repair	40	13	8.90	I
+healthcare electrical contractor	40	n/a	0.00
+machine wiring	40	23	1.56	IC
+pool heater wiring	40	18	0.00	I
+3 phase electrical service	30	n/a	5.24
+adu electrical	30	13	7.09	I
+boat lift wiring	30	n/a	0.00
+isolated power system	30	n/a	2.75
+retail electrical contractor	30	n/a	0.00
+apartment electrician	20	n/a	0.00
+commercial kitchen electrical	20	n/a	0.00
+detached garage electrical	20	n/a	0.00
+hoa lighting	20	n/a	0.00
+lighted mirror installation	20	n/a	0.00
+private power pole	20	n/a	0.00
+school electrical contractor	20	n/a	0.00
+service drop clearance	20	n/a	0.00
+smart home prewire	20	n/a	0.00
+underground service lateral	20	n/a	0.00
+barn electrical	0	n/a	2.15
+separate meter for adu	0	n/a	0.00
+swim spa electrical	0	n/a	0.00
+underground electrical line repair	0	n/a	0.00
+walk in cooler electrical	0	n/a	0.00
+home addition electrical
+garage conversion electrical
+electrical reconnect
+heat pump installation	49500	22	12.36
+outlet covers	18100	29	0.63	I
+steam shower	12100	31	1.79	I
+sauna heater	8100	20	2.39	I
+pdu	6600	35	3.62	I
+home energy audit	5400	40	6.19	I
+electrical maintenance	2900	24	9.59	C
+irrigation pump	2900	10	0.86	C
+vintage light fixtures	2900	25	0.65	C
+electrician hourly rate	1900	17	2.90	I
+electrician quote	1600	14	17.33	C
+power factor correction	1600	24	0.86	I
+50 amp rv outlet	1300	14	0.44	IC
+one line diagram	1000	26	3.21	I
+illuminated light switch	880	33	0.34	IT
+electrician cost	720	6	4.45	I
+heated waterer	720	22	3.64	IC
+electric fence installation	590	24	4.09	C
+harmonic filter	590	8	2.01	IC
+childproof outlets	480	14	0.39	IC
+lighting audit	480	24	0.00	I
+sauna electrical installation	480	14	10.71	I
+home electrification	390	22	11.35	I
+mobile home electrician	390	12	8.49	C
+replace light fixture	320	41	2.31	IC
+voltage regulator for home	260	33	0.44	IC
+wheelchair lift installation	260	19	4.60	T
+home inspection repairs	210	13	5.82	C
+handyman electrical	140	20	8.11	C
+rv hookup installation	140	11	0.00	I
+convert gas stove to electric	110	22	0.00	I
+data center electrical	110	13	3.49	I
+electrical safety check	110	15	8.05	I
+telecom electrician	90	22	7.27	I
+electrical demand	70	24	1.32	I
+elevator electrical	70	19	3.20	I
+load study	70	1	0.00	I
+stage power distribution	70	0	1.47	I
+gas to electric conversion	50	22	0.00	I
+event generator rental	30	n/a	4.35
+cell tower electrician	20	n/a	0.00
+electrician for property management	20	n/a	0.00
+farm electrician	20	n/a	0.00
+mobile home electrical pedestal	20	n/a	0.00
+high ceiling light bulb change	10	n/a	1.34
+historic home rewiring	10	n/a	0.00
+mobile home rewiring	10	n/a	0.00
+electrical engineer residential	0	n/a	0.00
+aging in place electrical
+electrical insurance claim

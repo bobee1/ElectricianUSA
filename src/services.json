@@ -1,0 +1,137 @@
+[
+ {
+  "slug": "emergency-electrician",
+  "name": "Emergency electrician",
+  "card": "Power loss, sparking outlets, burning smells and storm damage made safe and repaired."
+ },
+ {
+  "slug": "electrical-repair",
+  "name": "Electrical repair and troubleshooting",
+  "card": "Dead outlets, tripping breakers, flickering lights and buzzing switches traced and fixed."
+ },
+ {
+  "slug": "electrical-panel-upgrade",
+  "name": "Electrical panel upgrades",
+  "card": "100 to 200 amp upgrades, fuse box swaps and old Federal Pacific or Zinsco panels replaced."
+ },
+ {
+  "slug": "electrical-service-upgrade",
+  "name": "Service and meter upgrades",
+  "card": "Meter bases, service masts, underground laterals and utility disconnect and reconnect."
+ },
+ {
+  "slug": "house-rewiring",
+  "name": "House rewiring",
+  "card": "Whole-home and partial rewires, knob-and-tube and cloth wiring replaced."
+ },
+ {
+  "slug": "outlet-installation",
+  "name": "Outlet and GFCI installation",
+  "card": "New outlets, GFCI and AFCI protection, USB, 240V and outdoor outlets."
+ },
+ {
+  "slug": "light-switch-installation",
+  "name": "Switches and dimmers",
+  "card": "Single, 3-way and 4-way switches, LED dimmers, timers and motion sensors."
+ },
+ {
+  "slug": "lighting-installation",
+  "name": "Lighting installation",
+  "card": "Recessed lights, fixtures, chandeliers, pendants and under-cabinet lighting."
+ },
+ {
+  "slug": "outdoor-lighting",
+  "name": "Outdoor and landscape lighting",
+  "card": "Security, porch, landscape, deck and pathway lighting on safe outdoor circuits."
+ },
+ {
+  "slug": "ceiling-fan-installation",
+  "name": "Ceiling fan installation",
+  "card": "New fans, light-to-fan swaps, fan-rated boxes, bath and attic fans."
+ },
+ {
+  "slug": "surge-protection",
+  "name": "Surge protection and grounding",
+  "card": "Whole-home surge protectors, grounding rods and water and gas pipe bonding."
+ },
+ {
+  "slug": "generator-installation",
+  "name": "Generator installation",
+  "card": "Standby generators, transfer switches, interlock kits and home battery backup."
+ },
+ {
+  "slug": "ev-charger-installation",
+  "name": "EV charger installation",
+  "card": "Level 2 home chargers, dedicated 240V circuits and load management."
+ },
+ {
+  "slug": "solar-electrical",
+  "name": "Solar and battery electrical",
+  "card": "Inverter wiring, panel tie-ins, battery storage and solar detach and reset."
+ },
+ {
+  "slug": "electrical-inspection",
+  "name": "Electrical inspection",
+  "card": "Home safety, pre-purchase, insurance and rental inspections with written findings."
+ },
+ {
+  "slug": "dedicated-circuits",
+  "name": "Appliance and dedicated circuits",
+  "card": "Range, dryer, water heater, well pump and workshop circuits sized to the load."
+ },
+ {
+  "slug": "hvac-electrical",
+  "name": "HVAC and heating electrical",
+  "card": "AC, heat pump and mini-split circuits, baseboard heat, thermostats and heat cable."
+ },
+ {
+  "slug": "smart-home-installation",
+  "name": "Smart home installation",
+  "card": "Smart switches, lighting control, video doorbells and energy monitors."
+ },
+ {
+  "slug": "low-voltage-wiring",
+  "name": "Low-voltage and data wiring",
+  "card": "Ethernet, coax, TV mounting, speakers, doorbells and intercoms."
+ },
+ {
+  "slug": "smoke-detector-installation",
+  "name": "Smoke detectors and life safety",
+  "card": "Hardwired smoke and CO alarms, security cameras and access control wiring."
+ },
+ {
+  "slug": "remodel-electrical",
+  "name": "Remodel and new construction electrical",
+  "card": "Kitchen, bath, basement, addition and ADU wiring from rough-in to trim-out."
+ },
+ {
+  "slug": "pool-hot-tub-electrical",
+  "name": "Pool, spa and outdoor structures",
+  "card": "Pool and hot tub wiring, bonding, docks, sheds and detached garages."
+ },
+ {
+  "slug": "commercial-electrician",
+  "name": "Commercial electrician",
+  "card": "Tenant build-outs, commercial lighting, 3-phase service and sign wiring."
+ },
+ {
+  "slug": "industrial-electrician",
+  "name": "Industrial electrician",
+  "card": "Motors, VFDs, control panels, machinery hookups and plant maintenance."
+ },
+ {
+  "slug": "energy-efficiency",
+  "name": "Energy efficiency and electrification",
+  "card": "LED upgrades, power quality, load studies and gas-to-electric conversions."
+ },
+ {
+  "slug": "specialty-electrical",
+  "name": "Specialty electrical",
+  "card": "Mobile homes, RV hookups, farms, historic homes, saunas and accessibility."
+ },
+ {
+  "slug": "electrical-maintenance",
+  "name": "Electrical maintenance",
+  "card": "Annual checkups, preventive maintenance plans and property manager service."
+ }
+]
