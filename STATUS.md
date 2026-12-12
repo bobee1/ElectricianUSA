@@ -5,7 +5,7 @@ Rules: "Local Service Site SEO Criteria & AI Prompt" (https://claude.ai/artifact
 Plan: "Nationwide Electrician Local Services Site — Build Plan" (https://claude.ai/artifact/4J7FJgbPEGX4g5cFcenm3N).
 Full step log: [docs/RECORD-REGISTER.md](docs/RECORD-REGISTER.md).
 
-Last updated: 2026-12-12 (Build 1 — phase 1 done)
+Last updated: 2026-12-12 (Build 1 — phase 1 done; owner decisions applied)
 
 ## Previous
 - Build plan written (2026-11-16): one national brand, gated city waves, doorway-page safeguards, Cloudflare hosting.
@@ -20,7 +20,8 @@ Last updated: 2026-12-12 (Build 1 — phase 1 done)
 - **Services list:** 27 service hubs set in `src/services.json` with final URLs (`/services/{slug}/`). Cards show as text until each page is built, then link automatically.
 - **Sources opened and cited:** U.S. Fire Administration residential electrical fires, CPSC Publication 516 (aluminum wiring), EPA home EV charging, CDC carbon monoxide, ESFI.
 - **Checks:** audit PASS 0 issues; reading grade 5.6–7.1 (legal pages exempt); site audit clean; no overflow or console errors at 360/768/1280 px; Lighthouse mobile on home 100/100/100/100 (LCP 1.4 s, CLS 0).
-- **Not claimed anywhere (not confirmed yet):** 24/7, hours, years in business, reviews, prices, certifications. The audit fails the build if these words appear.
+- **Owner decisions applied (2026-12-12):** the call line is the owner's own business, open 24/7, 10+ years in business. Electrical work is done by independent local electrical contractors who hold the license; customers can check the license on the job. BrightWyre does not claim its own electrical license. Wording updated on home, About, Contact, Terms, Disclaimer (new "How BrightWyre works" section), Privacy, Editorial policy, footer and schema.
+- **Still not claimed:** reviews, ratings, prices, certifications, awards, arrival times. The audit fails the build on banned wording, including "our electricians" and "we are licensed".
 
 ## Coming
 | Build | Scope | Needs from owner |
@@ -36,8 +37,7 @@ Last updated: 2026-12-12 (Build 1 — phase 1 done)
 ## Open items / decisions needed
 - **Domain:** brightwyre.com recommended (brightwyre.us as a redirect). Not bought yet.
 - **Phone number:** 1-800-555-0199 is a placeholder in the 555-01xx range and cannot receive calls. Swap after deployment: change `phone_display` / `phone_e164` in `src/site.json`, rebuild, push.
-- **24/7 and years in business:** not used. If you want them on the site (as on SootMend and PipeMend), confirm and they will be added; the audit's banned list will be updated.
-- **Licensing statements to confirm:** pages say work is done by electricians who hold the license your state and city require, with a written estimate before work and permits when needed. Please confirm this matches how jobs are handled. Several states (for example Texas, California and Florida) restrict advertising electrical work to licensed contractors and may require a license number in ads; this needs a decision before launch.
+- **Licensing (decided 2026-12-12):** the area contractor's license is checked on the job; BrightWyre presents itself as connecting callers with licensed local contractors, not as the licensed electrician. Some states (for example Texas, California and Florida) have rules on advertising electrical work; review before launch if a state regulator raises it.
 - **Email:** add to `src/site.json` once the domain is bought.
 - **Resend env vars** for the contact form: `RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`.
 - **Semrush:** use the Semrush website in the built-in browser only, not the MCP connector.

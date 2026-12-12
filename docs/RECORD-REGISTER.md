@@ -24,4 +24,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 18 | 2026-12-12 | 1 | Audit, readability, site audit | Done | PASS 0 issues; FK 5.6–7.1 (legal exempt) |
 | 19 | 2026-12-12 | 1 | Responsive check 360/768/1280 + Lighthouse | Done | No overflow or console errors; home 100/100/100/100, LCP 1.4 s, CLS 0 |
 | 20 | 2026-12-12 | 1 | STATUS.md, register and README written; committed and pushed | Done | Branch `main` |
-| 21 | — | 2 | Research and site plan for owner approval | Planned | Competitor benchmarks, city waves, keyword map |
+| 21 | 2026-12-12 | 1 | Owner decisions: 24/7 yes, 10+ years yes, own-business call line; area contractor's license checked on the job | Done | site.json availability/years set; audit banned list updated |
+| 22 | 2026-12-12 | 1 | Wording updated to "connects you with licensed local electrical contractors" | Done | Home, About, Contact, Terms, Disclaimer (How BrightWyre works), Privacy, Editorial, footer, schema |
+| 23 | 2026-12-12 | 1 | Re-audit | Done | PASS 0 issues; home 1,798 words; readability PASS |
+| 24 | — | 2 | Research and site plan for owner approval | Planned | Competitor benchmarks, city waves, keyword map |

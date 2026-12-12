@@ -15,8 +15,9 @@ ROOT = Path(__file__).resolve().parent.parent
 PUB = ROOT / "public"
 SITE = json.loads((ROOT / "src" / "site.json").read_text())
 
-# Own-business site. 24/7, hours and years in business are NOT confirmed by the owner yet, so they stay banned.
-BANNED = ["24/7", "24 hours", "24-hour", "around the clock", "open now", "years in business", "10+ years",
+# Own-business call line: 24/7 and 10+ years in business are approved by the owner (2026-12-12).
+# Electrical work is done by independent local contractors, so BrightWyre never claims its own license.
+BANNED = ["open now", "our licensed", "we are licensed", "licensed electricians on staff", "our electricians",
           "certified", "iicrc-certified", "licensed technician", "insured and bonded", "5-star", "five-star",
           "award-winning", "minutes away", "60 minutes", "free estimate", "based in", "home base",
           "placeholder", "lorem", "coming soon", "example.com", "[placeholder]", "guaranteed arrival"]

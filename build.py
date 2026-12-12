@@ -200,13 +200,13 @@ def footer_html(pages_by_path):
   <div class="wrap f-grid">
     <div class="f-brand">
       <a class="logo" href="/"><img src="/img/brand/brightwyre-logo-reversed.svg" width="{LOGO_W}" height="40" alt="{SITE['brand']} home" loading="lazy"></a>
-      <p>{SITE['brand']} takes electrical service calls from homeowners, landlords and businesses across the United States, for repairs, panels, wiring, lighting and EV chargers.</p>
+      <p>{SITE['brand']} takes electrical service calls {SITE['availability']} from homeowners, landlords and businesses across the United States. {SITE['years_in_business']} years in business.</p>
       <p class="f-call">{call_button('btn btn-call btn-sm')}</p>
     </div>
     {''.join(cols)}
   </div>
   <div class="wrap f-legal">
-    <p>&copy; 2026 {SITE['brand']}. All rights reserved. Content on this site is general information, not legal, insurance or professional advice. Electrical work must be done by electricians who hold the licenses your state and city require, and most wiring jobs need a permit and inspection.</p>
+    <p>&copy; 2026 {SITE['brand']}. All rights reserved. Content on this site is general information, not legal, insurance or professional advice. {SITE['brand']} connects callers with independent local electrical contractors. The contractor who does the work holds the license your state and city require and is responsible for permits, pricing and workmanship; ask to see the license on the job. See our <a href="/disclaimer/">disclaimer</a>.</p>
   </div>
 </footer>"""
 
@@ -266,7 +266,7 @@ def schema_graph(meta, crumb_schema):
     if meta.get("home") or meta.get("service"):
         # No street address or price range to publish (nationwide, phone-only), so the
         # business is described as an Organization with a service catalog, not a LocalBusiness/Plumber.
-        graph[0]["description"] = "Electrical service taking calls from homes and businesses across the United States for repairs, panel upgrades, rewiring, lighting, generators and EV chargers."
+        graph[0]["description"] = "Electrical service line taking calls 24/7 from homes and businesses across the United States and connecting them with independent local electrical contractors for repairs, panel upgrades, rewiring, lighting, generators and EV chargers."
         graph[0]["knowsAbout"] = [{"@type": "Thing", "name": "Electrical wiring", "sameAs": "https://en.wikipedia.org/wiki/Electrical_wiring"}, {"@type": "Thing", "name": "Electrician", "sameAs": "https://en.wikipedia.org/wiki/Electrician"}]
         graph[0]["hasOfferCatalog"] = {"@type": "OfferCatalog", "name": "Electrical services", "itemListElement": [
                           {"@type": "Offer", "itemOffered": dict({"@type": "Service", "name": x["name"]},
@@ -303,7 +303,7 @@ def hero_html(meta):
 
 CTA_BAND = f"""<section class="cta-band" aria-label="Call {SITE['brand']}"><div class="wrap">
 <p class="cta-title">Power out, breaker tripping or a project to plan?</p>
-<p>Call {SITE['brand']} to talk it through and get an electrician started on the work.</p>
+<p>Call {SITE['brand']} {SITE['availability']} and get a local electrical contractor started on the work.</p>
 {call_button('btn btn-call btn-lg')}</div></section>"""
 
 
@@ -327,7 +327,7 @@ def sidebar_html(meta, pages_by_path):
                f'<li><a href="{p[1]}">{esc(p[0])}</a></li><li><a href="/locations/">All locations</a></li></ul></div>')
     return f"""<aside class="sidebar" aria-label="Get help and related pages">
 <div class="side-card side-call"><p class="side-title">Sparks, smells or no power?</p>
-<p>Call {SITE['brand']} for electrical repairs, panel upgrades, wiring and EV chargers.</p>
+<p>Call {SITE['brand']} {SITE['availability']} for electrical repairs, panel upgrades, wiring and EV chargers.</p>
 {call_button('btn btn-call btn-block')}</div>
 {'<div class="side-card"><p class="side-title">Electrical services</p><ul class="side-list">' + svc + '</ul></div>' if svc else ''}
 {loc}
