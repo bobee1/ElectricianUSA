@@ -38,4 +38,5 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 32 | 2026-12-12 | 3 | Services hub + 6 service pages written | Done | 1,502–1,662 words each; 3 SVG diagrams; FAQs, sources, schema |
 | 33 | 2026-12-12 | 3 | Home title/H1 moved to "Electrical Services"; in-text links added | Done | Home 1,798 words |
 | 34 | 2026-12-12 | 3 | Audit, readability, site audit, responsive, Lighthouse | Done | PASS 0 issues; FK 6.5–8.0; EV page 99/100/100/100 |
+| 36 | 2026-12-13 | Launch | Owner bought brightwyre.us on Spaceship; domain, canonicals, sitemap, robots, headers and lead sender switched from .com to .us | Done | Audit PASS 0 issues |
 | 35 | — | 3b | Next 6 service pages | Planned | Ceiling fan, outlet/GFCI, outdoor lighting, lighting, surge protection, commercial |

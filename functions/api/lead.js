@@ -3,7 +3,7 @@
 // Required environment variables (Cloudflare Pages > Settings > Variables):
 //   RESEND_API_KEY  - Resend API key (secret)
 //   LEAD_TO_EMAIL   - inbox that receives leads
-//   LEAD_FROM_EMAIL - verified sender, e.g. "BrightWyre Leads <leads@brightwyre.com>"
+//   LEAD_FROM_EMAIL - verified sender, e.g. "BrightWyre Leads <leads@brightwyre.us>"
 
 const json = (body, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } });

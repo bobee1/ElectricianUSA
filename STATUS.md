@@ -1,11 +1,11 @@
 # BrightWyre — Build Status
 
-Nationwide electrician services site. Brand **BrightWyre**, domain **brightwyre.com** (available at Spaceship on 2026-12-12, $9.48 first year; brightwyre.us also available, $4.14; neither bought yet).
+Nationwide electrician services site. Brand **BrightWyre**, domain **brightwyre.us** (available at Spaceship on 2026-12-12, $9.48 first year; brightwyre.us also available, $4.14; neither bought yet).
 Rules: "Local Service Site SEO Criteria & AI Prompt" (https://claude.ai/artifact/VJV1JuZvPmGccRmAsinGPr) and "Blog Post Criteria & SEO Writing Prompt" (https://claude.ai/artifact/Ax22YpCBzx4fBeVXiM2bmG).
 Plan: "Nationwide Electrician Local Services Site — Build Plan" (https://claude.ai/artifact/4J7FJgbPEGX4g5cFcenm3N).
 Full step log: [docs/RECORD-REGISTER.md](docs/RECORD-REGISTER.md).
 
-Last updated: 2026-12-12 (Build 3 — services hub + first 6 service pages done)
+Last updated: 2026-12-13 (domain brightwyre.us bought on Spaceship; site switched to .us; Cloudflare deploy next)
 
 ## Previous
 - Build plan written (2026-11-16): one national brand, gated city waves, doorway-page safeguards, Cloudflare hosting.
@@ -52,7 +52,7 @@ Last updated: 2026-12-12 (Build 3 — services hub + first 6 service pages done)
 | Launch | Buy domain, connect Cloudflare Pages, real toll-free number, email + Resend keys, Search Console and GA4 | Domain, number, email, keys |
 
 ## Open items / decisions needed
-- **Domain:** brightwyre.com recommended (brightwyre.us as a redirect). Not bought yet.
+- **Domain:** brightwyre.us recommended (brightwyre.us as a redirect). Not bought yet.
 - **Phone number:** 1-800-555-0199 is a placeholder in the 555-01xx range and cannot receive calls. Swap after deployment: change `phone_display` / `phone_e164` in `src/site.json`, rebuild, push.
 - **Licensing (decided 2026-12-12):** the area contractor's license is checked on the job; BrightWyre presents itself as connecting callers with licensed local contractors, not as the licensed electrician. Some states (for example Texas, California and Florida) have rules on advertising electrical work; review before launch if a state regulator raises it.
 - **Email:** add to `src/site.json` once the domain is bought.
@@ -61,7 +61,7 @@ Last updated: 2026-12-12 (Build 3 — services hub + first 6 service pages done)
 
 ## Deployment
 - Cloudflare Pages: connect `bobee1/ElectricianUSA`, branch `main`, framework preset None, no build command, build output directory `public`. `functions/` is picked up automatically for the contact form.
-- The temporary `*.pages.dev` address sends `X-Robots-Tag: noindex` (set in `_headers`) until brightwyre.com is connected.
+- The temporary `*.pages.dev` address sends `X-Robots-Tag: noindex` (set in `_headers`) until brightwyre.us is connected.
 
 ## How to build
 ```

@@ -1,4 +1,4 @@
-# BrightWyre (brightwyre.com)
+# BrightWyre (brightwyre.us)
 
 Static site for BrightWyre, a nationwide electrician services brand (repairs, panel upgrades, rewiring, lighting, generators, EV chargers, commercial and industrial work).
 
