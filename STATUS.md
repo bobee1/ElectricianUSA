@@ -5,7 +5,7 @@ Rules: "Local Service Site SEO Criteria & AI Prompt" (https://claude.ai/artifact
 Plan: "Nationwide Electrician Local Services Site — Build Plan" (https://claude.ai/artifact/4J7FJgbPEGX4g5cFcenm3N).
 Full step log: [docs/RECORD-REGISTER.md](docs/RECORD-REGISTER.md).
 
-Last updated: 2026-12-13 (domain brightwyre.us bought on Spaceship; site switched to .us; Cloudflare deploy next)
+Last updated: 2026-12-14 (live on brightwyre.us; GSC + Bing submitted; GA4 G-1K4HGXP69N added)
 
 ## Previous
 - Build plan written (2026-11-16): one national brand, gated city waves, doorway-page safeguards, Cloudflare hosting.

@@ -39,4 +39,7 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 33 | 2026-12-12 | 3 | Home title/H1 moved to "Electrical Services"; in-text links added | Done | Home 1,798 words |
 | 34 | 2026-12-12 | 3 | Audit, readability, site audit, responsive, Lighthouse | Done | PASS 0 issues; FK 6.5–8.0; EV page 99/100/100/100 |
 | 36 | 2026-12-13 | Launch | Owner bought brightwyre.us on Spaceship; domain, canonicals, sitemap, robots, headers and lead sender switched from .com to .us | Done | Audit PASS 0 issues |
+| 37 | 2026-12-13 | Launch | Owner deployed to Cloudflare Pages (brightwyre.pages.dev) and attached brightwyre.us; pages.dev confirmed noindex via X-Robots-Tag, .us indexable | Done | Checked live headers |
+| 38 | 2026-12-14 | Launch | Owner submitted sitemap to Google Search Console (15 pages discovered) and Bing Webmaster Tools | Done | — |
+| 39 | 2026-12-14 | Launch | GA4 G-1K4HGXP69N on all 16 pages, with click_to_call and generate_lead events; CSP allows Google Analytics; privacy policy names Google Analytics and its cookies | Done | Audit PASS |
 | 35 | — | 3b | Next 6 service pages | Planned | Ceiling fan, outlet/GFCI, outdoor lighting, lighting, surge protection, commercial |
